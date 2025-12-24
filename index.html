@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гастрономическая карта</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+
+        <!-- ШАПКА -->
+        <header class="header">
+            
+            <!-- Верх с городом -->
+            <div class="header-top">
+                <div class="content-aligner">
+                    <div class="logo">
+                        <img src="Логотип.png" alt="Лого" class="logo-img">
+                        <b>ГАСТРОНОМИЧЕСКАЯ<br>КАРТА</b>
+                    </div>
+                    <div class="lang-switch">RU <span style="color: gray;">EN</span></div>
+                </div>
+            </div>
+
+            <!-- Меню -->
+            <div class="nav-bar">
+                <div class="content-aligner">
+                    <div class="search-box">
+                        <span>🔍</span> 
+                        <input type="text" placeholder="Search">
+                    </div>
+
+                    <nav class="nav">
+                        <a href="#" class="nav-item">Списки</a>
+                        <a href="#" class="nav-item">Блог</a>
+                        <a href="#" class="nav-item">О проекте</a>
+                        <a href="#" class="nav-item">Контакты</a>
+                    </nav>
+
+                    <div class="header-contacts">
+                        <div class="phone-info">
+                            <b>+7 812 448 0741</b><br>
+                            <small>С 9:00 до 20:00</small>
+                        </div>
+                        <div class="phone-icon-box">
+                            <img src="Телефон.png" alt="Телефон" class="icon-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- СРЕДНЯЯ ЧАСТЬ -->
+        <div class="middle-section">
+            
+            <!-- Левый баннер -->
+            <aside class="banner-side">
+                <img src="Бургер.png" alt="Реклама">
+            </aside>
+
+            <!-- Центральный контент -->
+            <main class="main-content">
+                <p class="intro-text">
+                    Здесь вы можете выбрать место в городе, и вы увидите рестораны рядом с этим местом.
+                </p>
+
+                <!-- Карта + Карточки -->
+                <div class="content-grid">
+                    <div class="map-container">
+                        <img src="Карта.png" alt="Карта города">
+                    </div>
+                    
+                    <div class="cards-column">
+                        <img src="Еда.png" alt="Адрес" class="card-img">
+                        <img src="Кэтино.png" alt="Кэтино" class="card-img">
+                    </div>
+                </div>
+
+                <!-- Форма -->
+                <div class="contact-section">
+                    <h2>Остались вопросы?</h2>
+                    <p>Оставьте заявку, и мы пригласим вас на онлайн или офлайн встречу</p>
+                    <form class="contact-form">
+                        <input type="text" placeholder="Ваше имя" class="input-field name">
+                        <input type="text" placeholder="+7" class="input-field phone">
+                        <button type="submit" class="btn btn-submit">Записаться на встречу &rarr;</button>
+                    </form>
+                </div>
+            </main>
+
+            <!-- Правый баннер -->
+            <aside class="banner-side">
+                <img src="Реклама.png" alt="Реклама">
+            </aside>
+
+        </div>
+        <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="footer-wide">
+            
+            <!-- Левая часть -->
+            <div class="copyright-row">
+                <span class="year">© 2025</span>
+                <span class="rights">
+                    «Гастрономическая карта» ИП Выходец В.Р.<br>
+                    Все права защищены
+                </span>
+            </div>
+
+            <!-- Соцсети -->
+            <div class="socials">
+                
+                <div class="social-item">
+                    <img src="Однокласники.png" alt="OK" class="social-icon"> <span>OK</span>
+                </div>
+                
+                <div class="social-item">
+                    <img src="Макс.png" alt="MAX" class="social-icon"> <span>MAX</span>
+                </div>
+                
+                <div class="social-item">
+                    <img src="ВК.png" alt="VK" class="social-icon"> <span>VK</span>
+                </div>
+                
+                <div class="social-item">
+                    <img src="ТГ.png" alt="TG" class="social-icon"> <span>Telegram</span>
+                </div>
+            </div>
+
+        </div>
+    </footer>
